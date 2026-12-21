@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aquamarine;
+    margin: 100px auto;
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.cardlist{
+    width: 100%;
+    max-width: 350px;
+    height: 450px;
+} 
+.cardOne{
+    background-color: hsl(31, 77%, 52%);
+    border-radius: 10px 0 0 10px;
+}
+.cardTwo{
+    background-color: hsl(184, 100%, 22%);
+}
+.cardThree{
+    background-color: hsl(179, 100%, 13%);
+    border-radius: 0 10px 10px 0;
+}
+.attribution{
+    margin-top: 30px;
+}
