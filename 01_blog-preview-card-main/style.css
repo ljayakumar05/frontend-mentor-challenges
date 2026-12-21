@@ -11,10 +11,69 @@ body{
     height: 450px;
     margin: 80px auto;
     background-color: aliceblue;
-    border: 1px solid red;
+    border: 1px solid rgb(31, 29, 29);
     border-radius: 10px;
+    box-shadow: 5px 10px 5px black;
 
     display: flex;
     justify-content: center;
     align-items: center;
+}
+.card{
+   flex-direction: column;
+   display: flex;
+   align-items: left;
+   margin: 5px 20px;
+}
+.image{
+    width: 290px;
+    height: auto;
+    border-radius: 10px;
+    margin: 5px auto;
+}
+.card_smallHead{
+    background-color: hsl(47, 88%, 63%);
+    color: black;
+    padding: 8px;
+    width: 70px;
+    border-radius: 5px;
+    margin-top: 12px;
+    font-size: 14px;
+}
+.card_date{
+    color: black;
+    font-size: 12px;
+    margin-top: 10px;
+    font-family: "Fira Sans", sans-serif;
+}
+.card_title{
+    color: black;
+    font-size: 20px;
+    margin-top: 15px;
+    font-family: Fira Sans, sans-serif;
+}
+.card_description{
+    color: rgb(116, 116, 116);
+    font-size: 14px;
+    margin-top: 10px;
+    width: 100%;
+    line-height: 1.3rem;
+    font-family: "Fira Sans", sans-serif;
+}
+.card_author{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin-top: 15px;
+}
+.card_author img{
+    width: 30px;
+    margin-top: 5px;
+}
+.card_author p{
+    margin-left: 10px;
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    padding-top: 10px;
 }
