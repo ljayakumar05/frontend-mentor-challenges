@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(47, 88%, 63%);
+}
+.card_container{
+    width: 320px;
+    height: 450px;
+    margin: 80px auto;
+    background-color: aliceblue;
+    border: 1px solid red;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
