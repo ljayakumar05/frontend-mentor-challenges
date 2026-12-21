@@ -5,15 +5,19 @@
 }
 body{
     background-color: hsl(47, 88%, 63%);
+    font-family: 'Figtee', sans-serif;
+    min-height: 90vh;
 }
 .card_container{
-    width: 320px;
+    width: 100%;
+    max-width: 324px;
     height: 450px;
     margin: 80px auto;
+    margin-top: 80px;
     background-color: aliceblue;
     border: 1px solid rgb(31, 29, 29);
-    border-radius: 10px;
-    box-shadow: 5px 10px 5px black;
+    border-radius: 20px;
+    box-shadow: 5px 8px 1px black;
 
     display: flex;
     justify-content: center;
@@ -30,6 +34,7 @@ body{
     height: auto;
     border-radius: 10px;
     margin: 5px auto;
+    object-fit: cover;
 }
 .card_smallHead{
     background-color: hsl(47, 88%, 63%);
@@ -39,6 +44,11 @@ body{
     border-radius: 5px;
     margin-top: 12px;
     font-size: 14px;
+    font-family: 'Figtree';
+}
+.card_smallHead:hover{
+    color: #0a0a0a;
+    background-color: hsl(47, 91%, 25%);
 }
 .card_date{
     color: black;
@@ -76,4 +86,37 @@ body{
     font-weight: 600;
     font-size: 12px;
     padding-top: 10px;
+}
+.attribution{
+    margin-top: 140px;
+}
+
+
+/* Mobile responsive design */
+@media screen and (max-width: 480px) {
+
+    body{
+        background-color:  hsl(125, 93%, 60%);
+    }       
+    
+    .card_container{
+       margin-top: 120px;
+    }
+    .attribution{
+        margin-top: 120px;
+    }
+}
+
+/* Ipad and Tablet view */
+@media screen and (min-width: 768px) 
+              and (max-width: 1024px) {
+    body{
+        background-color: aqua;
+    }
+    .card_container{
+        margin-top: 120px;
+    }
+    .attribution{
+        margin-top: 140px;
+    }
 }
