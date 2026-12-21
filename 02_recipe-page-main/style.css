@@ -5,7 +5,7 @@
 }
 body{
     background-color: hsl(30, 54%, 90%);
-    height: 100vh;
+    height: auto;
 }
 .recipt_container{
     display: flex;
@@ -16,7 +16,7 @@ body{
     width: auto;
     max-width: 500px;
     height: auto;
-    margin: 20px auto;
+    margin: 50px auto;
     border-radius: 20px;
     background-color: hsl(0, 0%, 100%);
 }
@@ -32,24 +32,29 @@ body{
 .recipt_head{
     text-align: left;
     margin-bottom: 10px;
+    font-size: 24px;
+    color: hsl(30, 10%, 34%);
 }
 .recipt_head-small{
-    font-size: 12px;
-    color: gray;
-    line-height: 1.1rem;
+    font-size: 11px;
+    width: 100%;
+    color: hsl(30, 10%, 34%);
+    line-height: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
 }
 .time{
-    margin: 20px auto;
-    background-color: hsl(331, 43%, 85%);
+    margin: 10px auto;
+    background-color: hsl(30, 54%, 90%);
     width: 100%;
     height: auto;
     max-width: 450px;
     padding: 5px;
+    border-radius: 10px;
 }
 .time h2{
     font-size: 18px;
     color: hsl(332, 51%, 32%);
-    padding: 10px;
+    padding: 5px;
 }
 .time ul{
     margin-left: 30px;
@@ -57,7 +62,70 @@ body{
 }
 .time li{
     padding: 3px;
+    font-size: 14px;
+    color: hsl(30, 12%, 27%);
 }
 .time span{
+    font-weight: bold;
+}
+.ingredients{
+    margin: 10px auto;
+}
+.ingredients h2{
+    color: hsl(14, 45%, 36%);
+    padding-bottom: 10px;
+    margin-left: -15px;
+}
+.ingredients ul li{
+    padding: 2px;
+    margin-left: 10px;
+    color: black;
+}
+.ingredients hr{
+    margin-top: 10px;
+}
+.instructions{
+    margin: 5px 30px;
+}
+.instr_header{
+    color: hsl(14, 45%, 36%);
+}
+.instr_list{
+    margin: 10px 30px;
+    font-family: 'Serif';
+}
+.instr_list li{
+    font-size: 16px;
+    line-height: 1.2rem;
+}
+.instr_list li::marker{
+    color: hsl(14, 45%, 36%);
+}
+.instr_list span{
+    font-weight: bold;
+}
+.nutrition{
+    margin: 20px 30px;
+}
+.nutrition_title{
+    color: hsl(14, 45%, 36%);
+}
+.nutrition p{
+    font-size: 12px;
+    margin-top: 10px;
+}
+.nut_table{
+    width: 100%;
+    text-align: left;
+    padding: 10px;
+    font-size: 14px;
+}
+.nut_table td{
+    padding-bottom: 5px;
+    color: hsl(14, 45%, 36%);
+    border-bottom: 0.1rem solid hsl(14, 45%, 36%);
+}
+.nut_sub{
+    color: hsl(14, 45%, 36%);
     font-weight: bold;
 }
