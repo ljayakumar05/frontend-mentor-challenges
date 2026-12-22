@@ -16,13 +16,25 @@ body{
 .cardlist{
     width: 100%;
     max-width: 350px;
-    height: 450px; 
+    height: 420px; 
 }  
+.cardImg{
+    margin-top: 50px;
+    margin-left: 30px;
+}
 .cardTitle{
-    text-align: center;
+    text-align: left;
     margin: 20px auto;
+    margin-left: 30px;
     color: aliceblue;
-    font-size: 28px;
+    font-size: 38px;
+}
+.card_description{
+    margin-left: 30px;
+    color: aliceblue;
+    width: 70%;
+    font-size: 18px;
+    line-height: 1.9rem;
 }
 .cardOne{
     background-color: hsl(31, 77%, 52%);
@@ -37,4 +49,12 @@ body{
 }
 .attribution{
     margin-top: 30px;
+}
+.card_btn{
+    padding: 15px 30px;
+    margin: 20px 30px;
+    border-radius: 20px;
+    border: none;
+    font-size: 14px;
+    color: hsl(31, 77%, 52%);
 }
