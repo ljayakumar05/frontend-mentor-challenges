@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body{
-    background-color: aquamarine;
+    background-color: #FFFF;
     margin: 100px auto;
 }
 .card{
@@ -57,4 +57,21 @@ body{
     border: none;
     font-size: 14px;
     color: hsl(31, 77%, 52%);
+}
+
+/* Mobile responsive design start */
+@media screen and (max-width: 767px) {
+    body{
+        background-color: white;
+    }
+    .card{
+        display: flex;
+        flex-direction: column;
+    }
+    .cardOne{
+        border-radius: 10px 10px 0 0;
+    }
+    .cardThree{
+        border-radius: 0 0 10px 10px;
+    }
 }
