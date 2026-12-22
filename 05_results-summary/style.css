@@ -136,4 +136,61 @@ body{
 }
 .attribution{
     font-size: 18px;
+    text-align: center;
+}
+
+@media screen and (max-width: 756px) {
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body{
+        background-color: gray;
+    }
+    .result_card{ 
+     height: 500px;
+     
+     display: flex;
+     flex-direction: column;
+    }
+    .cardOne{
+        border-radius: 0 0 20px 20px;
+        height: 500px;
+        margin-top: 10px;
+        margin-left: 1px;
+    }
+    .cardone_title{
+        font-size: 38px;
+    }
+    .cardone_Mark{
+        margin: 20px auto;
+    }
+    .oneTitle{
+        margin-top: -10px;
+    }
+    .oneTitlesmall{
+        font-size: 22px;
+        width: 80%;
+        padding-bottom: 10px;
+    }
+
+    .cardTwo{
+        width: 100%;
+        margin-left: 3px;
+        margin-top: -15px;
+        border-radius: 0 0 20px 20px;
+    }
+    .user_value_list{
+        margin-left: -1px;
+    }
+    .cardUser_btn{
+        margin-bottom: 20px;
+    }
+    .attribution{
+        margin-top: 190px;
+        font-size: 12px;
+        text-align: center;
+    }
+
 }
